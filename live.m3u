@@ -39,6 +39,9 @@ https://linkplay.short.gy/GLOBOSP/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/jc6G23A.jpg" group-title="ABERTOS", GLOBO SP (SATLABS)
 https://gvtelecom.satlabscloud.com.br/GLOBO_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/lcSElss.jpg" group-title="ABERTOS", GLOBO RJ
+https://cdn-aovivo-atualplay.nxtv.com.br/GLOBO_RIO/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/lcSElss.jpg" group-title="ABERTOS", GLOBO RJ (GLOBOPLAY)
 https://linkplay.short.gy/GLOBORJ/index.m3u8
 
@@ -66,6 +69,9 @@ https://live.mediapro.com.br/hls/bh-globo/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/IY8G1j5.jpg" group-title="ABERTOS", GLOBO DF (GLOBOPLAY)
 https://linkplay.short.gy/GLOBODF/index.m3u8
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/iJBfVOB.jpg" group-title="ABERTOS", GLOBO BA
+https://cdn-aovivo-atualplay.nxtv.com.br/GLOBO_BAHIA/index.m3u8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://imgur.com/iJBfVOB.jpg" group-title="ABERTOS", GLOBO BA (GLOBOPLAY)
 https://linkplay.short.gy/GLOBOBA/index.m3u8
 
@@ -73,7 +79,7 @@ https://linkplay.short.gy/GLOBOBA/index.m3u8
 https://Jqdqa1.short.gy/BANDRS/index.m3u8
 
 #EXTINF:-1 tvg-id="Band Porto Alegre" tvg-logo="https://imgur.com/W81OwiO.jpg" group-title="ABERTOS", BAND RS (BANDPLAY)
-https://jqdqa1.short.gy/BAND_RS/index.m3u8
+https://jqdqa1.short.gy/BANDPLAYRS/index.m3u8
 
 #EXTINF:-1 tvg-id="Band HD" tvg-logo="https://imgur.com/tZLhDaw.jpg" group-title="ABERTOS", BAND SP (BANDPLAY)
 https://jqdqa1.short.gy/BAND_SP/index.m3u8
@@ -450,7 +456,7 @@ https://linkplay.short.gy/GETVEXTRA/index.m3u8
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist1080p.m3u8
 
 #EXTINF:-1 tvg-id="ge-tv" tvg-logo="https://imgur.com/Zgt0eel.jpg" group-title="ESPORTE", GE TV (LGTV)
-https://amg00716-globo-amg00716c1-lg-br-9609.playouts.now.amagi.tv/1080p-cc/index.m3u8
+https://amg00716-globo-amg00716c1-lg-br-9609.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg00716-globo-gefast-lgbr/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ge-tv" tvg-logo="https://imgur.com/Zgt0eel.jpg" group-title="ESPORTE", GE TV (STV)
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/GE_Fast_BR/GE_Fastp1080.m3u8
@@ -502,17 +508,17 @@ https://eventos.maissbt.com/v1/master/215c0da80606fed29372070168106400a6ca7e1a/S
 #EXTINF:-1 tvg-logo="https://imgur.com/5h6EeEW.jpg" group-title="ESPORTE", SBT SPORTS
 https://eventos.maissbt.com/v1/manifest/215c0da80606fed29372070168106400a6ca7e1a/SSAI_MARATHON/887bbb41-f437-4078-8dae-366f6c331be4/0.m3u8
 
-#EXTINF:-1 tvg-id="NSports" tvg-logo="https://imgur.com/QgtDIaX.jpg" group-title="ESPORTE", N SPORTS (SOPLAY)
-https://origin-fast.b-cdn.net/NSPORTS/index.m3u8
-
 #EXTINF:-1 tvg-id="NSports" tvg-logo="https://imgur.com/QgtDIaX.jpg" group-title="ESPORTE", N SPORTS (INNovaTV)
 https://live01.innovatv.tv.br/Nsports_1080/index.m3u8
+
+#EXTINF:-1 tvg-id="NSports" tvg-logo="https://imgur.com/QgtDIaX.jpg" group-title="ESPORTE", N SPORTS (NXTV)
+https://cdn-aovivo-atualplay.nxtv.com.br/NSPORTS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (TCLTV)
 https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt_1080p.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (LGTV)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16337
+https://9dddda88.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTlNwb3J0c19ITFM/master.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (STV)
 https://cc-zv5hyc9jj47n5.akamaized.net/ogc/nsprt/nsprt_1080p.m3u8
@@ -526,17 +532,11 @@ https://linkplay.short.gy/GLOBOPLAYF1/index.m3u8
 #EXTINF:-1 tvg-logo="https://imgur.com/kwU7uoG.jpg" group-title="ESPORTE", GP TV (SOPLAY)
 https://origin-fast.b-cdn.net/GPTV/index.m3u8?zoneid=24425&token=f048b31138a29f6812a630800732296e81e7467a-345215754503865c6bbea1c19eca728d-1782427438-1782384238
 
-#EXTINF:-1 tvg-logo="https://imgur.com/kwU7uoG.jpg" group-title="ESPORTE", GP TV (TCLTV)
-https://amg26329-amg26329c1-amgplt0019.playout.now3.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/kwU7uoG.jpg" group-title="ESPORTE", GP TV (LGTV)
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=16499
-
-#EXTINF:-1 tvg-logo="https://imgur.com/kwU7uoG.jpg" group-title="ESPORTE", GP TV (STV)
-https://ogc-gptv-samsungtvplus-br.otteravision.com/ogc/gptv/gptv_1080p.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgur.com/kwU7uoG.jpg" group-title="ESPORTE", GP TV (GBPlay)
 https://origin-fast.b-cdn.net/GPTV/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://imgur.com/kwU7uoG.jpg" group-title="ESPORTE", GP TV (NXTV)
+https://cdn-aovivo-atualplay.nxtv.com.br/GPTV/index.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://s01.video.glbimg.com/x1080/8310612.jpg" group-title="ESPORTE", CANAL COMBATE (GLOBOPLAY)
 https://linkplay.short.gy/COMBATE/index.m3u8
@@ -565,8 +565,11 @@ https://linear-1026.frequency.stream/dist/lg-br/1026/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67813f3162bf016db944c9ab/featuredImage.jpg" group-title="ESPORTE", RED BULL TV PLUTO BR
 https://jmp2.uk/plu-67813f3162bf016db944c9ab.m3u8
 
-#EXTINF:-1 tvg-id=""  tvg-logo="" group-title="ESPORTE", FUEL TV (GBPlay)
+#EXTINF:-1 tvg-logo="" group-title="ESPORTE", FUEL TV (GBPlay)
 https://origin-fast.b-cdn.net/FUEL_TV/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="ESPORTE", FUEL TV (NXTV)
+https://cdn-aovivo-atualplay.nxtv.com.br/FUEL_TV/index.m3u8
 
 #EXTINF:-1 tvg-id="Woohoo.br" tvg-logo="https://imgur.com/oR11PaP.jpg" group-title="ESPORTE", WOOHOO (SATTV)
 http://streamer.sattvacabo.com.br/WOOHOO/index.m3u8?token=TLGacFXd0gIXIuo2u8Zj7f4FE5J2vtgf
@@ -686,14 +689,11 @@ http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1072.m3u8
 #EXTINF:-1 tvg-id="TELECINE CULT" tvg-logo="https://s02.video.glbimg.com/x1080/10221109.jpg" group-title="FILMES", TELECINE CULT (STONETV)
 http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1074.m3u8
 
-#EXTINF:-1 tvg-id="TNT HD" tvg-logo="https://imgur.com/JZsc2kf.jpg" group-title="FILMES", TNT (SATLABS)
-https://cdn-sp2.satlabscloud.com.br/TNT_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
-
-#EXTINF:-1 tvg-id="SPACE HD" tvg-logo="https://imgur.com/keRP8bD.jpg" group-title="FILMES", SPACE (SATLABS)
-https://cdn-sp2.satlabscloud.com.br/SPACE_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
+#EXTINF:-1 tvg-id="TNT HD" tvg-logo="https://imgur.com/JZsc2kf.jpg" group-title="FILMES", TNT
+https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
 
 #EXTINF:-1 tvg-id="SPACE HD" tvg-logo="https://imgur.com/keRP8bD.jpg" group-title="FILMES", SPACE
-https://t5r4e3w2q1y0.s21-cloudfront-net.lat/test/b0b1a4a02bd23e55c71db9094d118290/file.txt
+https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
 
 #EXTINF:-1 tvg-ID="" tvg-name="HBO" tvg-logo="" group-title="FILMES", HBO (STONETV)
 http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1128.m3u8
