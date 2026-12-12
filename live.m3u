@@ -4,6 +4,12 @@
 
 #EXTINF:-1 tvg-logo="https://imgur.com/Fyeiua8.jpg" group-title="AO VIVO", 
 
+#EXTINF:-1 tvg-logo="https://imgur.com/Fyeiua8.jpg" group-title="AO VIVO", ESPN
+http://streamer.sattvacabo.com.br/ESPN1/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+
+#EXTINF:-1 tvg-logo="https://imgur.com/Fyeiua8.jpg" group-title="AO VIVO", ESPN
+https://cdn-aovivo-atualplay.nxtv.com.br/ESPN/index.m3u8
+
 #EXTINF:-1 tvg-logo="https://imgur.com/Fyeiua8.jpg" group-title="AO VIVO", GLOBO_RIO
 https://cdn-aovivo-atualplay.nxtv.com.br/GLOBO_RIO/index.m3u8
 
@@ -422,8 +428,8 @@ http://streamer.sattvacabo.com.br/ESPN6/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mp
 #EXTINF:-1 tvg-id="ESPN 6" tvg-logo="https://imgur.com/h9l4jnB.jpg" group-title="ESPORTE", ESPN 6
 https://cdn-aovivo-atualplay.nxtv.com.br/ESPN_6/index.m3u8
 
-#EXTINF:-1 tvg-id="Bandsports HD" #EXTINF:-1 tvg-logo="https://imgur.com/X38gYdK.jpg" group-title="ESPORTE", BAND SPORTS (SATTV)
-http://streamer.sattvacabo.com.br/BAND_SPORTS_HD/index.m3u8?token=RGnYBgq1dxRk5Eur690t0mpVo01rfWpPLxrMx
+#EXTINF:-1 tvg-id="Bandsports HD" #EXTINF:-1 tvg-logo="https://imgur.com/X38gYdK.jpg" group-title="ESPORTE", BAND SPORTS (NETPLAYGO)
+https://cdn-1.netplaygo.com.br/BAND_SPORTS/index.m3u8
 
 #EXTINF:-1 tvg-id="Bandsports HD" #EXTINF:-1 tvg-logo="https://imgur.com/X38gYdK.jpg" group-title="ESPORTE", BAND SPORTS (NXTV)
 https://cdn-aovivo-atualplay.nxtv.com.br/BAND_SPORTS/playlist.m3u8
@@ -514,17 +520,11 @@ https://live01.innovatv.tv.br/Nsports_1080/index.m3u8
 #EXTINF:-1 tvg-id="NSports" tvg-logo="https://imgur.com/QgtDIaX.jpg" group-title="ESPORTE", N SPORTS (NXTV)
 https://cdn-aovivo-atualplay.nxtv.com.br/NSPORTS/index.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (TCLTV)
-https://ogc-nsprt-tcl-roku-syndication.otteravision.com/ogc/nsprt/nsprt_1080p.m3u8
-
 #EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (LGTV)
 https://9dddda88.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfTlNwb3J0c19ITFM/master.m3u8
 
-#EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (STV)
-https://cc-zv5hyc9jj47n5.akamaized.net/ogc/nsprt/nsprt_1080p.m3u8
-
-#EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (MOVIE ARK)
-https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/e8f0afbd0dc24b80ac2737ef1d36210e/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://imgur.com/lgkVTLH.jpg" group-title="ESPORTE", N SPORTS FAST (NETPLAYGO)
+https://cdn-1.netplaygo.com.br/NSPORTS/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://s04.video.glbimg.com/x1080/14335647.jpg" group-title="ESPORTE", GLOBOPLAY F1 (GLOBOPLAY)
 https://linkplay.short.gy/GLOBOPLAYF1/index.m3u8
@@ -662,44 +662,35 @@ http://45.134.141.161:2200/BRX/Paramount4_Plus_HD/index.m3u8
 
 ************************************************************  FILMES  ************************************************************
 
-#EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-logo="https://s03.video.glbimg.com/x1080/10221110.jpg" group-title="FILMES", TELECINE PREMIUM (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1071.m3u8
-
 #EXTINF:-1 tvg-id="TELECINE PREMIUM" tvg-logo="https://s03.video.glbimg.com/x1080/10221110.jpg" group-title="FILMES", TELECINE PREMIUM
-http://79.127.243.211:14648/tcp_1080
 
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-logo="https://s01.video.glbimg.com/x1080/10221184.jpg" group-title="FILMES", TELECINE ACTION (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1075.m3u8
 
-#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-logo="https://s01.video.glbimg.com/x1080/10221184.jpg" group-title="FILMES", TELECINE ACTION
-http://79.127.243.211:14632/tca_1080
+#EXTINF:-1 tvg-id="TELECINE ACTION" tvg-logo="https://s01.video.glbimg.com/x1080/10221184.jpg" group-title="FILMES", TELECINE ACTION 
 
-#EXTINF:-1 tvg-id="TELECINE TOUCH" tvg-logo="https://s04.video.glbimg.com/x1080/10221239.jpg" group-title="FILMES", TELECINE TOUCH (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1070.m3u8
 
 #EXTINF:-1 tvg-id="TELECINE TOUCH" tvg-logo="https://s04.video.glbimg.com/x1080/10221239.jpg" group-title="FILMES", TELECINE TOUCH
-http://79.127.243.211:14652/tct_1080
 
-#EXTINF:-1 tvg-id="TELECINE FUN" tvg-logo="https://s03.video.glbimg.com/x1080/10223522.jpg" group-title="FILMES", TELECINE FUN (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1073.m3u8
 
-#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-logo="https://s02.video.glbimg.com/x1080/10221225.jpg" group-title="FILMES", TELECINE PIPOCA (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1072.m3u8
+#EXTINF:-1 tvg-id="TELECINE FUN" tvg-logo="https://s03.video.glbimg.com/x1080/10223522.jpg" group-title="FILMES", TELECINE FUN
 
-#EXTINF:-1 tvg-id="TELECINE CULT" tvg-logo="https://s02.video.glbimg.com/x1080/10221109.jpg" group-title="FILMES", TELECINE CULT (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1074.m3u8
+
+#EXTINF:-1 tvg-id="TELECINE PIPOCA" tvg-logo="https://s02.video.glbimg.com/x1080/10221225.jpg" group-title="FILMES", TELECINE PIPOCA
+
+
+#EXTINF:-1 tvg-id="TELECINE CULT" tvg-logo="https://s02.video.glbimg.com/x1080/10221109.jpg" group-title="FILMES", TELECINE CULT
+
 
 #EXTINF:-1 tvg-id="TNT HD" tvg-logo="https://imgur.com/JZsc2kf.jpg" group-title="FILMES", TNT
 https://cdn-aovivo-atualplay.nxtv.com.br/TNT/index.m3u8
 
+#EXTINF:-1 tvg-id="TNT HD" tvg-logo="https://imgur.com/JZsc2kf.jpg" group-title="FILMES", TNT
+https://cdn-1.netplaygo.com.br/TNT/index.m3u8
+
 #EXTINF:-1 tvg-id="SPACE HD" tvg-logo="https://imgur.com/keRP8bD.jpg" group-title="FILMES", SPACE
 https://cdn-aovivo-atualplay.nxtv.com.br/SPACE/index.m3u8
 
-#EXTINF:-1 tvg-ID="" tvg-name="HBO" tvg-logo="" group-title="FILMES", HBO (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1128.m3u8
-
-#EXTINF:-1 tvg-ID="" tvg-name="HBO 2" tvg-logo="" group-title="FILMES", HBO 2 (STONETV)
-http://189.76.71.35:8555/live/cdn_stonetv/cdn_stonetv/1127.m3u8
+#EXTINF:-1 tvg-id="SPACE HD" tvg-logo="https://imgur.com/keRP8bD.jpg" group-title="FILMES", SPACE
+https://cdn-1.netplaygo.com.br/SPACE/index.m3u8
 
 
 ************************************************************  ESPORTE LATINO  ************************************************************
@@ -793,7 +784,10 @@ https://jmp2.uk/plu-63a0e33a45264d000850ed7e.m3u8
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5e9f2c05172a0f0007db4786/featuredImage.jpg" group-title="ESPORTE INT", CBS SPORTS HQ
 https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8
 
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/featuredImage.jpg" group-title="ESPORTE INT", CLARO SPORTS
+#EXTINF:-1 tvg-logo="https://imgur.com/qh4Qhi0.jpg" group-title="ESPORTE INT", CLARO SPORTS 
+https://cdnbarinas.tvzamora.com/clarosport/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6320d2755e54db000783fd87/featuredImage.jpg" group-title="ESPORTE INT", CLARO SPORTS FAST (PLUTOTV)
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 
 #EXTINF:-1 tvg-logo="https://imgur.com/yk80ZmP.jpg" group-title="ESPORTE INT", Court Sports Network *
@@ -815,7 +809,7 @@ https://live-news-manifest.tubi.video/live-news-manifest/csm/extlive/tubiprd01,F
 https://live.relentlessinnovations.net:1936/futbolnetwork/futbolnetwork/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/648c2a27976ee900085a8524/featuredImage.jpg" group-title="ESPORTE INT", MY PADEL TV
-https://daiconnect.com/live/hls/tvup/sportsstudios-mypadeltv/.m3u8
+https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-wld6i0zk01cqq.m3u8
 
 #EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6549306c83595c000815a696/featuredImage.jpg" group-title="ESPORTE INT", NBC SPORTS
 https://jmp2.uk/plu-6549306c83595c000815a696.m3u8
